@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media.bidtech.co.id/bidtech/bidtech.svg" alt="Logo Bidtech" width="100" />
+<img src="https://www.bidtech.co.id/logo/Logo.webp" alt="Logo Bidtech" width="100" />
 
 # Bidtech Solutions
 
@@ -20,7 +20,7 @@
 ## 👋 Tentang Kami
 
 <p align="center">
-  <img src="https://media.bidtech.co.id/bidtech/github/bidtech-office.webp" alt="Suasana kantor Bidtech di Batam" width="100%" />
+  <img src="https://www.bidtech.co.id/images/hd/brand/bidtech-real-office.webp" alt="Suasana kantor Bidtech di Batam" width="100%" />
 </p>
 
 **Bidtech** adalah software house di bawah **PT Solusi Bisnis Jalanin Aja Dulu** yang berbasis di Batam, Indonesia. Kami membantu UMKM dan bisnis menengah bertransformasi digital lewat aplikasi web dan mobile yang dibangun sesuai kebutuhan, mulai dari usaha penyewaan kendaraan, restoran, wedding organizer, hingga organisasi dan sekolah.
