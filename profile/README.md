@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://www.bidtech.co.id/logo/Logo.webp" alt="Logo Bidtech" width="100" />
+<img src="https://www.bidtech.co.id/logo/Logo.webp" alt="Logo Bidtech" width="250" />
 
 # Bidtech Solutions
 
